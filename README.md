@@ -105,7 +105,7 @@
 <br/>
 <a href="https://nightlink.dev/"><img src="./assets/projects/nightlink.png" width="72" alt="Nightlink"/></a>
 <h3><a href="https://nightlink.dev/">Nightlink</a></h3>
-<sub><b>Solo</b> · iPhone & web</sub>
+<sub><b>Solo</b> · iPhone, Android & web</sub>
 <p>A dream journal and social network. Log a dream by voice or text, get an AI title and summary, and choose who gets to see each one. <a href="https://jettnguyen.github.io/#project/nightlink">Read&nbsp;more&nbsp;→</a></p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Csupabase%2Cvercel%2Cgithubactions&theme=dark" />
@@ -113,6 +113,7 @@
 </picture>
 <br/><br/>
 <a href="https://apps.apple.com/us/app/nightlink-social/id6768789704?ppid=51e85a05-3f4b-4016-a6f3-34fd77ba46df"><img src="./assets/buttons/app-store.svg" alt="App Store"/></a>
+<a href="https://github.com/JettNguyen/Nightlink/releases/latest/download/Nightlink.apk"><img src="./assets/buttons/android.svg" alt="Android"/></a>
 <a href="https://nightlink.dev/"><img src="./assets/buttons/website.svg" alt="Website"/></a>
 <a href="https://github.com/JettNguyen/Nightlink"><img src="./assets/buttons/code.svg" alt="Code"/></a>
 <br/><br/>
@@ -123,7 +124,7 @@
 <br/>
 <a href="https://tempify.me/"><img src="./assets/projects/tempify.png" width="72" alt="Tempify"/></a>
 <h3><a href="https://tempify.me/">Tempify</a></h3>
-<sub><b>Solo</b> · iPhone & web</sub>
+<sub><b>Solo</b> · iPhone, Android & web</sub>
 <p>Five daily music games for people who know their songs. An agent writes each day's puzzles two weeks ahead and drops any fact it can't check. <a href="https://jettnguyen.github.io/#project/tempify">Read&nbsp;more&nbsp;→</a></p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cvite%2Ctailwind%2Csupabase%2Cworkers%2Cpy&theme=dark" />
@@ -131,6 +132,7 @@
 </picture>
 <br/><br/>
 <a href="https://apps.apple.com/us/app/tempify-me/id6765572192?ppid=f2aa16bb-7d62-49df-bafe-8c35f58c63ad"><img src="./assets/buttons/app-store.svg" alt="App Store"/></a>
+<a href="https://github.com/JettNguyen/Tempify/releases/latest/download/Tempify.apk"><img src="./assets/buttons/android.svg" alt="Android"/></a>
 <a href="https://tempify.me/"><img src="./assets/buttons/website.svg" alt="Website"/></a>
 <a href="https://github.com/JettNguyen/Tempify"><img src="./assets/buttons/code.svg" alt="Code"/></a>
 <br/><br/>
