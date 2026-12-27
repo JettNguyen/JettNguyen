@@ -47,7 +47,7 @@
       </ul>
     </td>
     <td width="47%" valign="top">
-      <em>I graduated from UF in May 2026 with a B.S. in Computer Science and a minor in Public Relations, and I'm looking for work where those two overlap: building AI agents, and being able to explain why people can trust them. At Otian AI, which I co-founded with Jack Raney, I lead engineering on Archie, an AI agent that runs on your own computer. It can draft an email or a calendar change, but it can't send or make it until a person says yes, and the code makes sure of that. Outside of Otian, I build my own apps, run agents for my own work, and produce music.</em>
+      <em>I graduated from UF in May 2026 with a B.S. in Computer Science and a minor in Public Relations, and I'm looking for work where those two overlap: building AI agents, and being able to explain why people can trust them. At Otian AI, which I co-founded with Jack Raney, I lead engineering on Archie, an AI agent that runs on your own computer. It can draft an email, but it can't send it until a person says yes, and the code makes sure of that. Outside of Otian, I build my own apps, run agents for my own work, and produce music.</em>
     </td>
   </tr>
 </table>
@@ -63,7 +63,7 @@
 <a href="https://otianai.com/"><img src="./assets/projects/archie.png" width="72" alt="Archie"/></a>
 <h3><a href="https://otianai.com/">Archie</a></h3>
 <sub><b>Otian AI</b> · Mac, Windows & iPhone · Beta</sub>
-<p>A personal AI agent that runs on your own computer and answers you from the chat apps you already use. It can draft the email or the calendar change, but nothing goes out until you say yes. I lead engineering. <a href="https://jettnguyen.github.io/#project/archie">Read&nbsp;more&nbsp;→</a></p>
+<p>A personal AI agent that runs on your own computer and answers you from the chat apps you already use. It can draft the email, but nothing goes out in your name until you say yes. I lead engineering. <a href="https://jettnguyen.github.io/#project/archie">Read&nbsp;more&nbsp;→</a></p>
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Crust%2Ctauri%2Ctailwind%2Csqlite%2Cfirebase&theme=dark" />
 <img src="https://skillicons.dev/icons?i=react%2Cts%2Crust%2Ctauri%2Ctailwind%2Csqlite%2Cfirebase&theme=light" height="32" alt="React, TypeScript, Rust, Tauri, Tailwind CSS, SQLite, Firebase" title="React, TypeScript, Rust, Tauri, Tailwind CSS, SQLite, Firebase" />
